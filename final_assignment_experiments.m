@@ -5,14 +5,17 @@
 % Probability matrix
 syms p q r 
 P_sym = [
-    [ 1-p, p, 0, 0, 0 ];
-    [ q, 1-p, p, 0, 0 ];
+    [ 0, 1, 0, 0, 0 ];
+    [ q, r, p, 0, 0 ];
     [ 0, q, r, p, 0 ];
     [ 0, 0, q, r, p ];
-    [ 0, 0, 0, q, 1-q ];
+    [ 0, 0, 0, 1, 0 ];
     ];
 
-P_val = eval( subs( P_sym, [ p, q, r ], [ 0.6, 0.1, 0.3 ] ) );
+P_val = eval( subs( P_sym, [ q, r, p ], [ 0.1, 0.3, 0.6 ] ) );
+
+% First find for 10 steps Chapman -> P^10
+P_pow = P_val^10
 
 [ V, D ] = eig( P_val );
 D
