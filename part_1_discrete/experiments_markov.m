@@ -44,10 +44,10 @@ pi_normalized = pi / sum( pi ) % Just normalize
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % Attempt over increasing powers to see convergence
-P_2   = P_val * P_val;   % P^2
-P_4   = P_2 * P_2;       % P^4
-P_8   = P_4 * P_4;       % P^8
-P_16  = P_8 * P_8;       % P^16
-P_32  = P_16 * P_16;     % P^32
-P_64  = P_32 * P_32;     % P^64
+P_2 = P_val * P_val;     % P^2
+P_4 = P_2 * P_2;         % P^4
+P_8 = P_4 * P_4;         % P^8
+P_16 = P_8 * P_8;        % P^16
+P_32 = P_16 * P_16;      % P^32
+P_64 = P_32 * P_32;      % P^64
 P_128 = P_64 * P_64;     % P^128
