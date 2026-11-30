@@ -19,7 +19,7 @@ P_sym = [
 P_val = eval( subs( P_sym, [ q, r, p ], [ 0.1, 0.3, 0.6 ] ) );
 
 % First find for 10 steps Chapman -> P^10
-P_10 = P_val^10
+P_chapman_10 = P_val^10
 
 [ V, D ] = eig(P_val);
 V
@@ -31,13 +31,13 @@ pi_normalized = pi / sum( pi ) % Just normalize
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Use the left side for representing the steady state
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-[ V_left, D_left ] = eig(P_val');
-V_left
-D_left
-
-pi = V_left( :, 1 );
-pi_normalized = pi / sum( pi ) % Just normalize
+% 
+% [ V_left, D_left ] = eig(P_val');
+% V_left
+% D_left
+% 
+% pi = V_left( :, 1 );
+% pi_normalized = pi / sum( pi ) % Just normalize
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Convergence Analysis
