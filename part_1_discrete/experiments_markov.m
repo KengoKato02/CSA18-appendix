@@ -4,7 +4,7 @@
 
 % @brief Experiments Document for my Final Assignment
 % @author KATO Kengo
-% @date 2026-10-16
+% @date 2026-11-16
 
 % Probability matrix
 syms p q r 

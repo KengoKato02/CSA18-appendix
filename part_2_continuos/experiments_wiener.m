@@ -2,6 +2,10 @@
 % Simulates and plots repeated sample paths over time.
 % Each path is built from right, stationary, and left steps.
 
+% @brief Experiments Document for my Final Assignment
+% @author KATO Kengo
+% @date 2026-11-29
+
 p = 0.6;   % Move right
 r = 0.3;   % Stay the same
 q = 0.1;   % Move left
