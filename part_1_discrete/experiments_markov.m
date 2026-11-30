@@ -26,7 +26,7 @@ V
 D
 
 pi = V( :, 1 );
-pi_normalized = pi / sum( pi ) % Just normalize
+pi_normalized = pi / sum( pi ) % Normalize
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Use the left side for representing the steady state
@@ -37,7 +37,7 @@ V_left
 D_left
 
 pi = V_left( :, 1 );
-pi_normalized = pi / sum( pi ) % Just normalize
+pi_normalized = pi / sum( pi ) % Normalize
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Convergence Analysis
