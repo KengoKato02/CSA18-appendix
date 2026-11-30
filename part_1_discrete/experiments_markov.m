@@ -31,13 +31,13 @@ pi_normalized = pi / sum( pi ) % Just normalize
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Use the left side for representing the steady state
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-% 
-% [ V_left, D_left ] = eig(P_val');
-% V_left
-% D_left
-% 
-% pi = V_left( :, 1 );
-% pi_normalized = pi / sum( pi ) % Just normalize
+
+[ V_left, D_left ] = eig(P_val');
+V_left
+D_left
+
+pi = V_left( :, 1 );
+pi_normalized = pi / sum( pi ) % Just normalize
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Convergence Analysis
